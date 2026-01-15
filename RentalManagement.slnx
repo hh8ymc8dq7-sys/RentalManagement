@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RentalManagement.Application/RentalManagement.Application.csproj" Id="dc261096-ddf4-4065-bc29-776b926ee0fd" />
+  <Project Path="RentalManagement.Domain/RentalManagement.Domain.csproj" Id="d1ac0e94-af30-4255-b1bc-d82bc37cd5bb" />
+  <Project Path="RentalManagement.Infrastructure/RentalManagement.Infrastructure.csproj" Id="eeb6e188-293b-4720-8682-7f582f253eac" />
+  <Project Path="RentalManagement.UI/RentalManagement.UI.csproj" />
+</Solution>
